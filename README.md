@@ -2,7 +2,7 @@
 
 **Software Developer | C++ & Rust**
 
-I build native tools and backend services in C++ and Rust, with some C# and Python on the side and TypeScript for the web.
+I build native tools and backend services in C++ and Rust, with some C# and Python on the side and TypeScript for the web. Currently studying reverse engineering.
 
 ### Professional Stack
 
@@ -34,4 +34,4 @@ I build native tools and backend services in C++ and Rust, with some C# and Pyth
 
 ### Interests
 
-Systems Programming · Backend Development · Web Development · AI Tooling
+Systems Programming · Reverse Engineering · Backend Development · Web Development · AI Tooling
