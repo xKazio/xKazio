@@ -2,7 +2,7 @@
 
 **Software Developer | C++ & Rust**
 
-<br>
+I build native tools and backend services in C++ and Rust, with some C# and Python on the side and TypeScript for the web.
 
 ### Professional Stack
 
@@ -31,12 +31,6 @@
 
 ![Cisco: CPA Programming Essentials in C++](https://img.shields.io/badge/Cisco-CPA%3A%20Programming%20Essentials%20in%20C%2B%2B-049FD9?style=flat-square)
 ![Coddy: C++](https://img.shields.io/badge/Coddy-C%2B%2B-00599C?style=flat-square)
-
-### Open Source
-
-**[PoroTool](https://github.com/xKazio/PoroTool)** — League of Legends loot & profile tool. Built with C#.
-
-**[discify](https://github.com/xKazio/discify)** — Shows Spotify podcasts in your Discord status. Built with Rust.
 
 ### Interests
 
